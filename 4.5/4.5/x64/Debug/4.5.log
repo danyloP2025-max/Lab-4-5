@@ -1,0 +1,4 @@
+﻿  4.5.cpp
+D:\Visual studio\Program 2.1\4.5\4.5.cpp(27,24): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+D:\Visual studio\Program 2.1\4.5\4.5.cpp(28,15): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+  4.5.vcxproj -> D:\Visual studio\Program 2.1\4.5\x64\Debug\4.5.exe
